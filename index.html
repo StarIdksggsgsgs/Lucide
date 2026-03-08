@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Loading...</title>
+<script>
+function openPage() {
+    var win = window.open("about:blank", "_blank");
+
+    win.document.write(`
+        <!DOCTYPE html>
+        <html>
+        <head>
+        <title>Lucide</title>
+        <style>
+            html, body {
+                margin:0;
+                padding:0;
+                height:100%;
+                width:100%;
+                overflow:hidden;
+                background:black;
+            }
+            iframe {
+                border:none;
+                width:100%;
+                height:100%;
+            }
+        </style>
+        </head>
+        <body>
+            <iframe src="https://andrewdavidsonphotography.com/"></iframe>
+        </body>
+        </html>
+    `);
+
+    win.document.close();
+}
+</script>
+</head>
+<body onload="openPage()">
+</body>
+</html>
